@@ -4,7 +4,7 @@
 
 ## BPMN 2.0 conformance
 
-The main goal of the project is to create effective business-process running engine with Process Execution Conformance as stated in OMG's BPMN standard. Current version of BPMN standard is 2.0.
+The main goal of the project is to create effective business-process execution engine with Process Execution Conformance as stated in OMG's BPMN standard. Current version of BPMN standard is 2.0.
 
 **gobpm**, according to claimning Process Execution Conformance, MUST fully support and interpret the operational semantics and
 Activity life-cycle. **gobpm** MUST fully support and interpret the underlying metamodel.
