@@ -13,7 +13,7 @@ Activity life-cycle. **gobpm** MUST fully support and interpret the underlying m
 
 ## Module structure
 
-**gobpm** initially split on two different modules:
+**gobpm** is initially splitted on two different modules:
 
 - model -- module to load or create process model with all checks needed.
 
