@@ -17,5 +17,5 @@ Activity life-cycle. **gobpm** MUST fully support and interpret the underlying m
 
 - model -- module to load or create process model with all checks needed.
 
-- bpm -- run-time engine to execute processess modelled in model module
+- thresher -- run-time engine to execute processess modelled in model module
 
