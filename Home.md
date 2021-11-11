@@ -13,9 +13,9 @@ Activity life-cycle. **gobpm** MUST fully support and interpret the underlying m
 
 ## Module structure
 
-**gobpm** is initially splitted on two different modules:
+**gobpm** is initially splitted on two main modules:
 
-- model -- module to load or create process model with all checks needed.
+- model -- module to load/save or create process model with all checks needed.
 
-- thresher -- run-time engine to execute processess modelled in model module
+- thresher -- run-time engine to execute processes loaded/created in model module
 
